@@ -38,3 +38,6 @@ def login(username, password):
 def logout():
     import streamlit as st
     st.session_state.user = None
+def current_user():
+    import streamlit as st
+    return st.session_state.get("user")

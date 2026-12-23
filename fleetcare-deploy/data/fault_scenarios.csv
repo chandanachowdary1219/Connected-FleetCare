@@ -1,0 +1,5 @@
+scenario,engine_temp,battery_voltage,speed,rpm,oil_pressure,engine_hours,label
+normal,82,12.5,55,2200,38,250,LOW
+overheating,112,12.2,45,2600,32,600,HIGH
+battery,88,11.4,40,1800,35,300,MEDIUM
+degrading,98,12.0,70,4200,22,850,MEDIUM

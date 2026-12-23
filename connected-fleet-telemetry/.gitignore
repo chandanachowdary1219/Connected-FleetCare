@@ -4,3 +4,4 @@ __pycache__/
 fleetcare.db
 .env
 .streamlit/secrets.toml
+*.zip

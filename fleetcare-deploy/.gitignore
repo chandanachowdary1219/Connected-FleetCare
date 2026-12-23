@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+fleetcare.db
+.env
+.streamlit/secrets.toml
+*.zip
